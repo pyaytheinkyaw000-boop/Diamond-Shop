@@ -2,6 +2,10 @@ DIAMOND SHOP - STATIC WEBSITE / PWA
 
 Files to upload to the ROOT of your GitHub repository:
 index.html, style.css, app.js, manifest.webmanifest, sw.js, README.txt
+<a href="https://t.me/Dave0232"
+   target="_blank">
+   Telegram မှာ Order ပို့ရန်
+</a>
 
 Free hosting with GitHub Pages:
 1. Open your repository on GitHub.
